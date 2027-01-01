@@ -189,6 +189,7 @@ ByteDance Research / Seed 的视频生成预训练 + 机器人操作工作。
 - **RLBench**, *RLBench: The Robot Learning Benchmark & Learning Environment*, 2019.09, RA-L 2020. [[📄 Paper](https://arxiv.org/abs/1909.12271)] [[💻 Code](https://github.com/stepjam/RLBench)]
 - **RoboCasa**, *RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots*, 2024.06, RSS 2024. [[📄 Paper](https://arxiv.org/abs/2406.02523)] [[🌍 Website](https://robocasa.ai/)] [[💻 Code](https://github.com/robocasa/robocasa)]
 - **CALVIN**, *CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks*, 2021.12, RA-L 2022. [[📄 Paper](https://arxiv.org/abs/2112.03227)] [[💻 Code](https://github.com/mees/calvin)]
+- **BotsTest AI Lab**, *免费免安装浏览器端 MuJoCo WASM / Rapier3D 3D 机器人与具身智能仿真工作台（74 款官方机器人 + 35 场景 + 41 项三级任务）*. [[🌐 Live Workbench](https://ai.botstest.com/)]
 
 ---
 
